@@ -1,0 +1,32 @@
+# radarmoney
+
+用 AI 做的赚钱实验合集。每做一个实验，就把能复用的东西放进来：skill、脚本、流程和复盘，方便你直接拿去用，或者照着改成自己的版本。
+
+## 目录
+
+| 文件夹 | 放什么 |
+| --- | --- |
+| [`skills/`](skills/) | 给 Claude 用的 skill，装上后让 Claude 按固定流程干活 |
+
+以后的实验会按主题加新的文件夹。
+
+## 项目列表
+
+| 项目 | 位置 | 一句话 | 相关文章 |
+| --- | --- | --- | --- |
+| 知识动画短视频 | [`skills/vibe-knowledge-video`](skills/vibe-knowledge-video/) | 无配音、靠文字卡和音乐卡拍讲知识点的竖屏短视频，适合抖音 #Vibe知识大赏、TikTok、YouTube Shorts | X 长文（即将发布） |
+
+## 怎么用 skill
+
+每个 skill 是一个文件夹，核心是里面的 `SKILL.md`。
+
+- **Claude Code：** 把整个文件夹复制到 `~/.claude/skills/` 下，比如 `~/.claude/skills/vibe-knowledge-video/SKILL.md`，重开 Claude Code 后就能用。
+- **claude.ai：** 把文件夹打包成 zip，在设置里的 Skills 页面上传。
+
+装好后直接跟 Claude 说你要做什么，比如「用 vibe-knowledge-video 做一期讲沉没成本的视频」。
+
+## 使用前请注意
+
+- 示例里用到的书籍、文章内容，各自有许可协议，用之前看清楚并按要求署名。
+- 仓库不含任何有版权的配乐和商业字体，需要你自己准备。
+- 数字、研究结论要回到原始来源核对，平台规则（比如收益时长门槛）会变，发布前重新查。
