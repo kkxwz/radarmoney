@@ -15,15 +15,15 @@
 | 项目 | 位置 | 一句话 | 相关文章 |
 | --- | --- | --- | --- |
 | 知识动画短视频 | [`skills/vibe-knowledge-video`](skills/vibe-knowledge-video/) | 无配音、靠文字卡和音乐卡拍讲知识点的竖屏短视频，适合抖音 #Vibe知识大赏、TikTok、YouTube Shorts | X 长文（即将发布） |
-| Ego Lite 后台浏览 | [`skills/ego-background-setup`](skills/ego-background-setup/) | 让 Codex 独立填表、查网页，保留你的鼠标和键盘 | [复制指令](skills/ego-background-setup/README.md) |
+| Ego Lite 后台浏览 | [`skills/ego-background-setup`](skills/ego-background-setup/) | 让本机 AI 独立填表、查网页，保留你的鼠标和键盘 | [复制指令](skills/ego-background-setup/README.md) |
 
 ## 怎么用 skill
 
 每个 skill 是一个文件夹，核心是里面的 `SKILL.md`。
 
-- **Codex 后台浏览**，直接将下面这句话发给电脑上的 Codex。
+- **多 Agent 后台浏览**，把下方指令发给能运行本机命令的 AI 工具。
 
-  > 读取 https://raw.githubusercontent.com/kkxwz/radarmoney/main/skills/ego-background-setup/SKILL.md 按说明配置 Ego Lite，保留默认浏览器，禁止桌面接管。两轮验收通过后设为 Codex 默认。
+  > 读取 https://raw.githubusercontent.com/kkxwz/radarmoney/main/skills/ego-background-setup/SKILL.md 识别当前 AI、系统和浏览器，配置 Ego Lite。保留默认浏览器，禁用桌面回退，验收通过后仅为当前 AI 设为默认。
 
 - **Claude Code：** 把整个文件夹复制到 `~/.claude/skills/` 下，比如 `~/.claude/skills/vibe-knowledge-video/SKILL.md`，重开 Claude Code 后就能用。
 - **claude.ai：** 把文件夹打包成 zip，在设置里的 Skills 页面上传。
