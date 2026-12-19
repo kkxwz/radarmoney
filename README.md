@@ -19,16 +19,24 @@
 
 ## 怎么用 skill
 
-每个 skill 是一个文件夹，核心是里面的 `SKILL.md`。
+把下面任意一条指令复制给能访问 GitHub 的 AI。每次使用时让它重新读取默认分支，就能跟上仓库更新。需要操作电脑时，请使用能执行本机命令的 AI 工具。
 
-- **多 Agent 后台浏览**，把下方指令发给能运行本机命令的 AI 工具。
+### 让 AI 在后台操作网页
 
-  > 读取 https://raw.githubusercontent.com/kkxwz/radarmoney/main/skills/ego-background-setup/SKILL.md 识别当前 AI、系统和浏览器，配置 Ego Lite。保留默认浏览器，禁用桌面回退，验收通过后仅为当前 AI 设为默认。
+> 从 https://github.com/kkxwz/radarmoney 默认分支读取最新版 ego-background-setup，帮我配置 Ego Lite 后台浏览。保留系统默认浏览器，禁止接管桌面。两轮验收通过后，仅为当前 AI 设为默认。
+
+### 做一期知识动画短视频
+
+> 从 https://github.com/kkxwz/radarmoney 默认分支读取最新版 vibe-knowledge-video，帮我做一期讲沉没成本的竖屏知识动画，先给我两版脚本挑选。
+
+更多用法见 [Skill 目录](skills/README.md)。如果 AI 无法访问 GitHub，可以下载对应的 Skill 文件夹，连同脚本和示例一起交给它。
+
+### 可选的本地安装方式
 
 - **Claude Code：** 把整个文件夹复制到 `~/.claude/skills/` 下，比如 `~/.claude/skills/vibe-knowledge-video/SKILL.md`，重开 Claude Code 后就能用。
 - **claude.ai：** 把文件夹打包成 zip，在设置里的 Skills 页面上传。
 
-装好后直接跟 Claude 说你要做什么，比如「用 vibe-knowledge-video 做一期讲沉没成本的视频」。
+手动安装的副本不会随仓库自动更新。需要新版时，请重新读取默认分支并核对版本。
 
 ## 使用前请注意
 

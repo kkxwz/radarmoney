@@ -2,9 +2,9 @@
 
 把下面整句复制给能运行本机命令的 AI 工具。无需先下载整个仓库。
 
-> 读取 https://raw.githubusercontent.com/kkxwz/radarmoney/main/skills/ego-background-setup/SKILL.md 识别当前 AI、系统和浏览器，配置 Ego Lite。保留默认浏览器，禁用桌面回退，验收通过后仅为当前 AI 设为默认。
+> 从 https://github.com/kkxwz/radarmoney 默认分支读取最新版 ego-background-setup，帮我配置 Ego Lite 后台浏览。保留系统默认浏览器，禁止接管桌面。两轮验收通过后，仅为当前 AI 设为默认。
 
-日常用 Chrome 且希望迁移时，可补一句“从 Chrome 导入我确认的资料”。用 Edge、Tabbit 等就换成实际名称。只想试用时加一句“不迁移数据，不改全局指令”。如果 AI 无法访问链接，下载同目录的 [SKILL.md](SKILL.md) 发给它。
+日常用 Chrome 且希望迁移时，可补一句“从 Chrome 导入我确认的资料”。用 Edge、Tabbit 等就换成实际名称。只想试用时加一句“不迁移数据，不改全局指令”。如果 AI 无法访问链接，把 [SKILL.md](SKILL.md) 和 [探测脚本](scripts/detect.py) 一起交给它。
 
 ## 自动识别的范围
 

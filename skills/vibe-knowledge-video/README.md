@@ -15,18 +15,18 @@
 
 完整规则在 [`SKILL.md`](SKILL.md)。
 
-## 安装
+## 使用
+
+把下面这句话发给能访问 GitHub 的 AI，按需替换主题和平台。
+
+> 从 https://github.com/kkxwz/radarmoney 默认分支读取最新版 vibe-knowledge-video，帮我做一期讲沉没成本的竖屏知识动画，先给我两版脚本挑选。
+
+Claude 会先跟你确认内容来源和许可、系列名、选题、配乐、目标平台门槛和本机字体，再开始写脚本。
+
+## 可选的本地安装
 
 - **Claude Code：** 把这个文件夹复制到 `~/.claude/skills/vibe-knowledge-video/`。
 - **claude.ai：** 把这个文件夹打包成 zip，在设置里的 Skills 页面上传。
-
-## 使用
-
-跟 Claude 说：
-
-> 用 vibe-knowledge-video，从《某本书》第 X 节挑一个点做一期，目标平台抖音和 TikTok，配乐用我给的这首。
-
-Claude 会先跟你确认内容来源和许可、系列名、选题、配乐、目标平台门槛和本机字体，再开始写脚本。
 
 ## 需要的环境
 
