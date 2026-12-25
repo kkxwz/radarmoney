@@ -14,12 +14,17 @@
 
 | 项目 | 位置 | 一句话 | 相关文章 |
 | --- | --- | --- | --- |
+| 微信小程序成长计划 | [`skills/wx-miniprogram-growth-plan`](skills/wx-miniprogram-growth-plan/) | 判断报名资格、核对 AI 资源到账、排查生图和 Token 扣量问题 | [一键安装](skills/wx-miniprogram-growth-plan/README.md) |
 | 知识动画短视频 | [`skills/vibe-knowledge-video`](skills/vibe-knowledge-video/) | 无配音、靠文字卡和音乐卡拍讲知识点的竖屏短视频，适合抖音 #Vibe知识大赏、TikTok、YouTube Shorts | X 长文（即将发布） |
 | Ego Lite 后台浏览 | [`skills/ego-background-setup`](skills/ego-background-setup/) | 让本机 AI 独立填表、查网页，保留你的鼠标和键盘 | [复制指令](skills/ego-background-setup/README.md) |
 
 ## 怎么用 skill
 
 把下面任意一条指令复制给能访问 GitHub 的 AI。每次使用时让它重新读取默认分支，就能跟上仓库更新。需要操作电脑时，请使用能执行本机命令的 AI 工具。
+
+### 参加微信小程序成长计划
+
+> 从 https://github.com/kkxwz/radarmoney 默认分支读取最新版 wx-miniprogram-growth-plan，只把这个技能和配套文件安装到当前 AI。已有同名技能先问我。安装后先查活动是否开放，再帮我判断能否报名，先别提交或领取。
 
 ### 让 AI 在后台操作网页
 

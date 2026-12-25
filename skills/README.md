@@ -4,6 +4,7 @@
 
 | skill | 用途 |
 | --- | --- |
+| [`wx-miniprogram-growth-plan`](wx-miniprogram-growth-plan/) | 微信小程序成长计划的报名、领取、估值、模型接入与排错 |
 | [`vibe-knowledge-video`](vibe-knowledge-video/) | 做无配音的竖屏知识动画短视频：选题脚本、卡拍渲染、混音、封面、发布文案 |
 | [`ego-background-setup`](ego-background-setup/) | 多 Agent 后台浏览配置，迁移可选，保留系统默认浏览器 |
 
